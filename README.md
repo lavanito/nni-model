@@ -1,6 +1,6 @@
 # nni-model
 
-The model behind the AI readiness demonstrator. It works out real NNI per head at constant 2021 PPPs for six economies and splits each year's growth into parts that add up exactly.
+The model from which the figures in [*The Governed RAG*](https://github.com/lavanito/python-rag-textbook) come. It works out real NNI per head at constant 2021 PPPs for six economies and splits each year's growth into parts that add up exactly.
 
 Economies: United States, euro area (21 members, built here), United Kingdom, China, India, Japan.
 
@@ -20,11 +20,11 @@ Growth in real NNI per head, in log points, splits into:
 |---|---|
 | C1a Income gap | Depreciation, resource depletion, net income from abroad |
 | C2 Deflator mix | Whether output prices rise faster than household prices |
-| C4 Real GDP per head | Later split into output per hour worked, hours per worker and workers per person (needs PWT hours) |
+| C4 Real GDP per head | To 2023, also split into C4a output per hour worked, C4b hours per worker and C4c workers per person |
 
 The parts add up to the total exactly. The check term (CHK) compares the total with WDI's published adjusted NNI per head; it is zero where WDI converts at the official exchange rate.
 
-The derivation, line by line, is in the project doc `claude/a4-identity-derivation.md` (agreed 26 October 2026).
+The formulas, line by line, are in [`METHOD.md`](METHOD.md).
 
 ## Flags
 
@@ -61,7 +61,11 @@ To write the page's input file: `python -m nni_model.export`.
 
 ## Licence
 
-Code: MIT, Lavan Mahadeva Limited. Data: World Bank, World Development Indicators, CC BY 4.0.
+Code: MIT, Lavan Mahadeva Limited. Data: World Bank, World Development Indicators, CC BY 4.0; Penn World Table 11.0, CC BY 4.0; Eurostat, reuse allowed with the source acknowledged. Each data folder's README gives the full terms.
+
+## How to cite
+
+Use "Cite this repository" on GitHub, or `CITATION.cff`.
 
 ## Glossary
 

@@ -3,7 +3,7 @@
 What this file does
     For one economy and one data snapshot, works out real NNI per head and
     splits each year's growth into parts that add up exactly (identity agreed
-    by Lavan on 26 October 2026; claude/a4-identity-derivation.md):
+    by Lavan on 26 October 2026; METHOD.md):
 
         growth = C1a income gap + C2 deflator mix + C4 real GDP per head
 
