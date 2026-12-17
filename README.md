@@ -65,7 +65,7 @@ Code: MIT, Lavan Mahadeva Limited. Data: World Bank, World Development Indicator
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or `CITATION.cff`.
+Use "Cite this repository" on GitHub, or `CITATION.cff`. The DOI of version 0.9.0 is https://doi.org/10.5281/zenodo.25325176.
 
 ## Glossary
 
