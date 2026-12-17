@@ -7,7 +7,8 @@
   "creators": [
     {
       "name": "Mahadeva, Lavan",
-      "affiliation": "Lavan Mahadeva Limited"
+      "affiliation": "Lavan Mahadeva Limited",
+      "orcid": "0009-0007-8976-6617"
     }
   ],
   "description": "<p>nni-model calculates real net national income (NNI) per head at constant 2021 purchasing power parities (PPPs) for 6 economies: the United States, the euro area, the United Kingdom, Japan, China and India. It splits each year's growth into parts that add up exactly: the gap between national income and GDP, the difference between output prices and household prices, and real GDP per head. Until 2023, real GDP per head is split further into output per hour worked, hours per worker and workers per person.</p><p>The data are annual, from 2000 to 2025, from the World Bank's World Development Indicators in 2 editions (October 2026 and March 2024), with hours and employment from the Penn World Table 11.0. The euro area is built from its 21 members. Each series has a data quality rating for each purpose and economy, with a reason.</p><p>Limits: the World Bank's adjusted NNI ends in 2021 (2018 for the United Kingdom), so later years are nowcasts and are flagged. Growth in real GDP has the same sign as in the Penn World Table for 137 of 138 economy-years, but the 2021 level agrees closely for only 1 of 6 economies.</p><p>The figures in The Governed RAG, a textbook with tested Python code, come from this model. The code was written and tested with an AI coding assistant. The formulas and the data quality ratings were written or approved by the author.</p><p>Licences: code, MIT; World Bank and Penn World Table data, CC BY 4.0; Eurostat data, reuse allowed with the source acknowledged.</p>",
