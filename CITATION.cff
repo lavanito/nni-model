@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+type: software
+title: "nni-model: real net national income per head for six economies, with a growth split and data quality ratings"
+version: 0.9.0
+doi: 10.5281/zenodo.25325176
+authors:
+  - family-names: Mahadeva
+    given-names: Lavan
+    affiliation: Lavan Mahadeva Limited
+    orcid: https://orcid.org/0009-0007-8976-6617
+repository-code: https://github.com/lavanito/nni-model
+license: MIT
+abstract: "nni-model calculates real net national income (NNI) per head at constant 2021 purchasing power parities (PPPs) for 6 economies: the United States, the euro area, the United Kingdom, Japan, China and India. It splits each year's growth into parts that add up exactly: the gap between national income and GDP, the difference between output prices and household prices, and real GDP per head. Until 2023, real GDP per head is split further into output per hour worked, hours per worker and workers per person.\nThe data are annual, from 2000 to 2025, from the World Bank's World Development Indicators in 2 editions (October 2026 and March 2024), with hours and employment from the Penn World Table 11.0. The euro area is built from its 21 members. Each series has a data quality rating for each purpose and economy, with a reason.\nLimits: the World Bank's adjusted NNI ends in 2021 (2018 for the United Kingdom), so later years are nowcasts and are flagged. Growth in real GDP has the same sign as in the Penn World Table for 137 of 138 economy-years, but the 2021 level agrees closely for only 1 of 6 economies.\nThe figures in The Governed RAG, a textbook with tested Python code, come from this model. The code was written and tested with an AI coding assistant. The formulas and the data quality ratings were written or approved by the author.\nLicences: code, MIT; World Bank and Penn World Table data, CC BY 4.0; Eurostat data, reuse allowed with the source acknowledged."
+keywords:
+  - net national income
+  - real income
+  - national accounts
+  - growth accounting
+  - purchasing power parity
+  - productivity
+  - data quality
+  - official statistics
+  - World Development Indicators
+  - Penn World Table
+  - JEL C82
+  - JEL E01
+  - JEL O47
