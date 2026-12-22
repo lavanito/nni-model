@@ -1,6 +1,6 @@
 {
   "title": "nni-model: real net national income per head for six economies, with a growth split and data quality ratings",
-  "version": "0.9.0",
+  "version": "0.9.1",
   "upload_type": "software",
   "access_right": "open",
   "license": "mit",

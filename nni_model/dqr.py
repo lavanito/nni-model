@@ -79,8 +79,8 @@ INDIA_GDP = (LOW, why("C-time", "Temporal Consistency",
 PPP_CN_IN = (LOW, why("C-measured", "Segment Documentation",
                       "PPPs extrapolated from the 2021 benchmark; wide error margins for China and India"))
 HOURS_CN_IN = (LOW, why("C-measured", "Provenance",
-                        "PWT hours come from weak underlying data (TED, ILO modelled estimates), "
-                        "not direct observation"))
+                        "PWT hours are estimated from indirect sources (TED, ILO modelled estimates), "
+                        "not observed directly"))
 
 PPP_EXTRAPOLATED = why("C-measured", "Segment Documentation",
                        "2022 onwards extrapolated from the ICP 2021 benchmark")
