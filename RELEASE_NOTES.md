@@ -1,5 +1,9 @@
 # Release notes
 
+## 0.9.1
+
+- **Data quality ratings:** the reason for the Low rating of hours worked in China and India now reads "PWT hours are estimated from indirect sources (TED, ILO modelled estimates), not observed directly", to match the data quality statement of 21 December 2026. No rating changes.
+
 ## 0.9.0
 
 First release of nni-model, the model from which the figures in *The Governed RAG* come.

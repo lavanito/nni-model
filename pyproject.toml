@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "nni-model"
-version = "0.9.0"
+version = "0.9.1"
 description = "Real NNI per head at constant 2021 PPPs for six economies, with an exact growth decomposition and data quality ratings."
 authors = [{name = "Lavan Mahadeva"}]
 license = {text = "MIT"}
