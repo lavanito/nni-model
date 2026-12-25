@@ -71,7 +71,7 @@ def why(criterion, concept, fact):
 
 
 CHINA_GDP = (MEDIUM, why("C-concept", "Agree with Real-world",
-                         "growth overstated by about 1.8 points a year, 2010-2016 "
+                         "real GDP growth overstated by about 2 percentage points a year, 2010-2016 "
                          "(Chen, Chen, Hsieh and Song, 2019); does not change the sign of growth"))
 INDIA_GDP = (LOW, why("C-time", "Temporal Consistency",
                       "base year changed from 2011-12 to 2022-23 (MoSPI, Feb 2026); "
